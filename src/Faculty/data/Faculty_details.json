@@ -1,0 +1,16 @@
+[
+  {
+    "id": "1",
+    "name": "Dr. Kumar",
+    "department": "Computer Science",
+    "designation": "Professor",
+    "experience": "12 Years"
+  },
+  {
+    "id": "2",
+    "name": "Dr. Priya",
+    "department": "Information Technology",
+    "designation": "Associate Professor",
+    "experience": "10 Years"
+  }
+]
